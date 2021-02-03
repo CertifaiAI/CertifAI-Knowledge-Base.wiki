@@ -1,5 +1,3 @@
-# Solutions to "Command Line Is Too Long Error"
-
 ## Scenario:
 During initial setup of IntelliJ and first time of running a Java script, it might failed to run due to "command line is too long" error. Similar error notifications popped up on IntelliJ interface as below:
 
