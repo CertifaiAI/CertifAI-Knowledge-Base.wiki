@@ -1,19 +1,51 @@
 # Intellij Setup
 
-- Download and select **Bellsoft Liberica JDK 8**
+## Download and select **Bellsoft Liberica JDK 8**
 
 1. Open up Intellij, go to File -> Project Structure
 
-![project structure](https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/project_structure.png)
-
-2. Go to the field of **Project SDK:**, choose **Add SDK** from the drop down and proceed to download Intellij Plugin Platform SDK.
-
-![addSDK](https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/addSDK.png)
+<p align="center">
+  <img width="500"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/project_structure.png">
+</p>  
 
 
+2. Go to the field of **Project SDK**, choose **Add SDK** from the drop down and proceed to download **Intellij Plugin Platform SDK**.
+
+<p align="center">
+  <img width="800"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/addSDK.png">
+</p>  
 
 
-- Make sure Java version, Language Level and Compiler Version is all at JDK 1.8
+3. Download **Bellsoft Liberica JDK 8**
+
+
+<p align="center">
+  <img width="800"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/downloadJDK.png">
+</p>  
+
+4. Click **Apply** upon complete download
+
+<p align="center">
+  <img width="800"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/applyjdk.png">
+</p>  
+
+
+5. Make sure that in the **project** tab, the project language level is set to **8**, click **OK** to reflect the changes
+
+<p align="center">
+  <img width="800"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/languagelevel.png">
+</p>  
+
+## Set each modules is imported and the project language level is set to **8**
+Going to **File -> Project Structure**, and head to second tab **Modules**
+There should be  
+- dl4j-cv-labs
+- dl4j-labs
+- traininglabs
+
+<p align="center">
+  <img width="800"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/module.png">
+</p> 
 
 
 ### Other things to aware
