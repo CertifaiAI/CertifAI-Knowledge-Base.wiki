@@ -5,8 +5,9 @@ Message template for support on Discord or other platforms can be found here:
 - [Message Template for Support](https://github.com/CertifaiAI/certifai-wiki/wiki/Message-Template-for-Support)
 
 ## TrainingLabs Support
-- [COMMAND LINE IS TOO LONG ERROR](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
+- Intellij 
 - [Intellij Setup to Run Training Labs](https://github.com/CertifaiAI/certifai-wiki/wiki/Intellij-Setup-for-Training-Labs-to-Run)
+- [Command Line is Too Long Error](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
 
 ## Computer VisionSupport
 
