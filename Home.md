@@ -7,13 +7,13 @@ Some templates might be of use for support:
 
 ## TABLE OF CONTENT
 
-### [Learn-Java-The-Certifai-Way Support](https://github.com/CertifaiAI/learn-java-the-certifai-way)
+### Learn-Java-The-Certifai-Way Support
 
 **Intellij**
 
 - [Lombok Plugin Installation](https://github.com/CertifaiAI/certifai-wiki/wiki/How-to-Install-Lombok-Plugin)
 
-### [TrainingLabs Support](https://github.com/CertifaiAI/TrainingLabs)
+### TrainingLabs Support
 
 **Intellij**
 - [Intellij Proper Setup for Training Labs to Run](https://github.com/CertifaiAI/certifai-wiki/wiki/Intellij-Proper-Setup-for-Training-Labs-to-Run)
@@ -29,6 +29,6 @@ Some templates might be of use for support:
 
 ### Computer Vision Support
 
-### [Time Series Labs Support](https://github.com/CertifaiAI/time-series-labs)
+### Time Series Labs Support
 
-### [Classifai Support](https://github.com/CertifaiAI/classifai)
+### Classifai Support
