@@ -1,4 +1,25 @@
-# Intellij Setup
+# To Import Training Labs
+
+1. Install [Intellij Community](https://www.jetbrains.com/idea/download) and open intellj application. 
+
+2. Proceed with cloning/downloading [TrainingLabs](https://github.com/CertifaiAI/TrainingLabs) from Github.
+
+3. Click the **open** button in Intellij,  
+and proceed with choosing the pom.xml at the root path of TrainingLabs (TrainingLabs/pom.xml).
+
+<p align="center">
+  <img width="500"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/openproject0.png">
+</p>  
+
+
+4. Wait for the bar to complete to start run any programs.
+
+<p align="center">
+  <img width="500"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/openproject0.png">
+</p>  
+
+
+# Java Setup
 
 ## Download and select **Bellsoft Liberica JDK 8**
 
