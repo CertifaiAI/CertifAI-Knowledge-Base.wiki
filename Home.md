@@ -6,11 +6,16 @@ Some templates might be of use for support:
 - [Wiki Page Template](https://github.com/CertifaiAI/certifai-wiki/wiki/Wiki-Page-Template)
 
 ## TABLE OF CONTENT
-**TrainingLabs Support**
-- [COMMAND LINE IS TOO LONG ERROR](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
 
-**Computer Vision Support**
+### TrainingLabs Support
 
-**Time Series Labs Support**
+**Intellij**
+- [Intellij Proper Setup](https://github.com/CertifaiAI/certifai-wiki/wiki/Intellij-Proper-Setup-for-Training-Labs-to-Run)
+- [Command Line is Too Long](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
 
-**Classifai Support**
+
+### Computer Vision Support
+
+### Time Series Labs Support
+
+### Classifai Support
