@@ -7,6 +7,7 @@ Some templates might be of use for support:
 
 ## TABLE OF CONTENT
 
+### [Learn-Java-The-Certifai-Way Support](https://github.com/CertifaiAI/learn-java-the-certifai-way)
 ### TrainingLabs Support
 
 **Intellij**
