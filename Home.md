@@ -8,7 +8,12 @@ Some templates might be of use for support:
 ## TABLE OF CONTENT
 
 ### [Learn-Java-The-Certifai-Way Support](https://github.com/CertifaiAI/learn-java-the-certifai-way)
-### TrainingLabs Support
+
+**Intellij**
+
+- [Lombok Plugin Setup]()
+
+### [TrainingLabs Support](https://github.com/CertifaiAI/TrainingLabs)
 
 **Intellij**
 - [Intellij Proper Setup](https://github.com/CertifaiAI/certifai-wiki/wiki/Intellij-Proper-Setup-for-Training-Labs-to-Run)
@@ -20,6 +25,6 @@ Some templates might be of use for support:
 
 ### Computer Vision Support
 
-### Time Series Labs Support
+### [Time Series Labs Support](https://github.com/CertifaiAI/time-series-labs)
 
-### Classifai Support
+### [Classifai Support](https://github.com/CertifaiAI/classifai)
