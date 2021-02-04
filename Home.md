@@ -20,6 +20,7 @@ Some templates might be of use for support:
 - [Shorten Command Line](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
 - [Import Training Labs Sub-Modules](https://github.com/CertifaiAI/certifai-wiki/wiki/Import-Training-Lab-Submodules)
 - [Entry point for Java program](https://github.com/CertifaiAI/certifai-wiki/wiki/Entry-Point-for-Java-Program)
+- [Use Plugin Registry](https://github.com/CertifaiAI/certifai-wiki/wiki/Use-Plugin-Registry)
 - [Start a New Project with DL4J Dependencies](https://github.com/CertifaiAI/certifai-wiki/wiki/New-Project-with-DL4J-Dependencies)
 
 
