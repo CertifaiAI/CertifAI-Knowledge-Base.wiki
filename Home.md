@@ -1,5 +1,6 @@
-Welcome to the Certifai wiki!
-This repo is served to solve users common issue by simply sending them a link.
+Welcome to the Certifai wiki! :partying_face:
+
+Certifai created this to better support out community by carefully structure the answers to some of the commonly faced issues.
 
 Some templates might be of use for support:
 - [Message Template for Support](https://github.com/CertifaiAI/certifai-wiki/wiki/Message-Template-for-Support) on Discord or other platforms
