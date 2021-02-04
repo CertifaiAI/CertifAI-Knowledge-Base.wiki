@@ -18,7 +18,7 @@ Some templates might be of use for support:
 **Intellij**
 - [Intellij Proper Setup for Training Labs to Run](https://github.com/CertifaiAI/certifai-wiki/wiki/Intellij-Proper-Setup-for-Training-Labs-to-Run)
 - [Shorten Command Line](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
-- [Import Training Labs Module](https://github.com/CertifaiAI/certifai-wiki/wiki/Import-Training-Lab-sub-modules)
+- [Import Training Labs Sub-Modules](https://github.com/CertifaiAI/certifai-wiki/wiki/Import-Training-Lab-sub-modules)
 - [Entry point for Java program](https://github.com/CertifaiAI/certifai-wiki/wiki/Entry-Point-for-Java-Program)
 - [Start a New Project with DL4J Dependencies](https://github.com/CertifaiAI/certifai-wiki/wiki/New-Project-with-DL4J-Dependencies)
 
