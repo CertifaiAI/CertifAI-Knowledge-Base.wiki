@@ -23,6 +23,9 @@ Some templates might be of use for support:
 - [Use Plugin Registry](https://github.com/CertifaiAI/certifai-wiki/wiki/Use-Plugin-Registry)
 - [Start a New Project with DL4J Dependencies](https://github.com/CertifaiAI/certifai-wiki/wiki/New-Project-with-DL4J-Dependencies)
 
+**Deeplearning4j**
+- [Schema Builder](https://github.com/CertifaiAI/certifai-wiki/wiki/Schema-with-Builder)
+
 
 ### Computer Vision Support
 
