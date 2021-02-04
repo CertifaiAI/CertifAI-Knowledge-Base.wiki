@@ -14,7 +14,7 @@ Some templates might be of use for support:
 - [Command Line is Too Long](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
 - [Import dl4j-labs/dl4j-cv-labs module](https://github.com/CertifaiAI/certifai-wiki/wiki/Import-Module)
 - [Run Button Cannot Be Found]()
-- [Start a New Folder with DL4J Dependencies]()
+- [Start a New Folder with DL4J Dependencies](https://github.com/CertifaiAI/certifai-wiki/wiki/New-Project-with-DL4J-Dependencies)
 
 
 ### Computer Vision Support
