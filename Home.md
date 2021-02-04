@@ -11,7 +11,7 @@ Some templates might be of use for support:
 
 **Intellij**
 
-- [Lombok Plugin Setup]()
+- [Lombok Plugin Installation](https://github.com/CertifaiAI/certifai-wiki/wiki/How-to-Install-Lombok-Plugin)
 
 ### [TrainingLabs Support](https://github.com/CertifaiAI/TrainingLabs)
 
