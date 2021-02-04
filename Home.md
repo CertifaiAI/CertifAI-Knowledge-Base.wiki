@@ -13,7 +13,7 @@ Some templates might be of use for support:
 - [Intellij Proper Setup](https://github.com/CertifaiAI/certifai-wiki/wiki/Intellij-Proper-Setup-for-Training-Labs-to-Run)
 - [Command Line is Too Long](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
 - [Import dl4j-labs/dl4j-cv-labs module](https://github.com/CertifaiAI/certifai-wiki/wiki/Import-Module)
-- [Run Button Cannot Be Found]()
+- [Run Button Cannot Be Found](https://github.com/CertifaiAI/certifai-wiki/wiki/Run-Button-Cannot-Be-Found-For-*.java-Program)
 - [Start a New Folder with DL4J Dependencies](https://github.com/CertifaiAI/certifai-wiki/wiki/New-Project-with-DL4J-Dependencies)
 
 
