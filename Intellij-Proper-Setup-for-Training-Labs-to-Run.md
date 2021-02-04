@@ -4,19 +4,26 @@
 
 2. Proceed with cloning/downloading [TrainingLabs](https://github.com/CertifaiAI/TrainingLabs) from Github.
 
-3. Click the **open** button in Intellij,  
+3. Click the **open** button in Intellij,
+
+<p align="center">
+  <img width="500"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/openproject0.png">
+</p>  
+
+  
 and proceed with choosing the pom.xml at the root path of TrainingLabs (TrainingLabs/pom.xml).
 
 <p align="center">
-  <img width="500"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/openproject0.png">
+  <img width="500"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/openproject1.png">
 </p>  
 
 
-4. Wait for the bar to complete to start run any programs.
+4. Wait for the bar to complete to start run any programs. (The bar normally appear at bottom right corner).
 
 <p align="center">
-  <img width="500"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/openproject0.png">
+  <img width="300"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/openproject2.png">
 </p>  
+
 
 
 # Java Setup
