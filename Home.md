@@ -24,6 +24,9 @@ Some templates might be of use for support:
 **Java Programming**
 - TBD
 
+**Python Programming**
+- TBD
+
 **Computer Vision**
 - TBD
 
