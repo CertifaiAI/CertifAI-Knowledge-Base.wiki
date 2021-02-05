@@ -8,15 +8,9 @@ Some templates might be of use for support:
 
 ## TABLE OF CONTENT
 
-### Learn-Java-The-Certifai-Way Support
-
 **Intellij**
 
 - [Lombok Plugin Installation](https://github.com/CertifaiAI/certifai-wiki/wiki/How-to-Install-Lombok-Plugin)
-
-### TrainingLabs Support
-
-**Intellij**
 - [Intellij Proper Setup for Training Labs to Run](https://github.com/CertifaiAI/certifai-wiki/wiki/Intellij-Proper-Setup-for-Training-Labs-to-Run)
 - [Shorten Command Line](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
 - [Import Training Labs Sub-Modules](https://github.com/CertifaiAI/certifai-wiki/wiki/Import-Training-Lab-Submodules)
@@ -27,9 +21,15 @@ Some templates might be of use for support:
 **Deeplearning4j**
 - [Schema Builder](https://github.com/CertifaiAI/certifai-wiki/wiki/Schema-with-Builder)
 
+**Java Programming**
+- TBD
 
-### Computer Vision Support
+**Computer Vision**
+- TBD
 
-### Time Series Labs Support
+**Time Series**
+- TBD
 
-### Classifai Support
+**Classifai**
+- TBD
+
