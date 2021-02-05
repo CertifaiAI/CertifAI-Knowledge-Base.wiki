@@ -1,13 +1,7 @@
-## Scenario:
-Describe the scenario for the issues raised here.
-
-## Explanations of Issue
-Provide an explanation of the issue here, if possible.
-
 ## Step-by-step Solutions
 Provide a step-by-step guide along with screenshots to guide users through. Assume that they know nothing, and assume nothing else in order to provide a good step-by-step guide. An example is provided here.
 
-0. Start up IntelliJ.
+At IntelliJ.
 1. Go to task bar and hover over "Run".
 2. Click "Edit Configurations"
 
@@ -20,9 +14,3 @@ Provide a step-by-step guide along with screenshots to guide users through. Assu
 
 5. Click "Apply" and then "OK"
 6. Rerun the script. The script should be successfully compiled and run without this error.
-
-## Corresponding Issue:
-[Attach_Issue_title_here](attach_issue_URL_here)
-
-## Solution Reference:
-You can insert any references that you use here.
