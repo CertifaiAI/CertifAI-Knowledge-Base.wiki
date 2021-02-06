@@ -12,7 +12,7 @@ Some templates might be of use for support:
 
 - [Lombok Plugin Installation](https://github.com/CertifaiAI/certifai-wiki/wiki/How-to-Install-Lombok-Plugin)
 - [Intellij Proper Setup for Training Labs to Run](https://github.com/CertifaiAI/certifai-wiki/wiki/Intellij-Proper-Setup-for-Training-Labs-to-Run)
-- [Shorten Command Line](https://github.com/CertifaiAI/certifai-wiki/wiki/COMMAND-LINE-IS-TOO-LONG-ERROR)
+- [Shorten Command Line](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Shorten-Command-Line)
 - [Import Training Labs Sub-Modules](https://github.com/CertifaiAI/certifai-wiki/wiki/Import-Training-Lab-Submodules)
 - [Entry point for Java program](https://github.com/CertifaiAI/certifai-wiki/wiki/Entry-Point-for-Java-Program)
 - [Use Plugin Registry](https://github.com/CertifaiAI/certifai-wiki/wiki/Use-Plugin-Registry)
