@@ -31,7 +31,7 @@ Some templates might be of use for support:
 - TBD
 
 **Time Series**
-- TBD
+- [Installing Plotly Extension for Jupyter](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Installing-Plotly-Extension-for-Jupyter)
 
 **Classifai**
 - TBD
