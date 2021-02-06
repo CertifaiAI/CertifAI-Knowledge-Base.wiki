@@ -30,7 +30,7 @@ and proceed with choosing the pom.xml at the root path of TrainingLabs (Training
 
 ## Download and select **Bellsoft Liberica JDK 8**
 
-1. Open up Intellij, go to File -> Project Structure
+1. Open up Intellij, go to **File** -> **Project Structure**
 
 <p align="center">
   <img width="500"src="https://s3.eu-central-1.wasabisys.com/certifai-wiki/TrainingLabs/project_structure.png">
