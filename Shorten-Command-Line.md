@@ -1,4 +1,4 @@
-## Step-by-step Solutions
+## Step-by-step Solutions to Shorten Command Line for a Particular File
 1. Go to task bar and hover over "Run".
 2. Click "Edit Configurations"
 
@@ -11,3 +11,16 @@
 
 5. Click "Apply" and then "OK"
 6. Rerun the script. The script should be successfully compiled and run without this error.
+
+## Step-by-step Solutions To Shorten Command Line by Default
+1. Go to task bar and hover over "Run".
+2. Click "Edit Configurations"
+
+![image](https://user-images.githubusercontent.com/49669630/106746670-cfd88f80-665d-11eb-9ee2-2ab5d453f338.png)
+
+3. On left navigation bar, click "Templates" > "Application, and click the dropdown button beside "Shorten command line" and select "classpath file" 
+
+![image](https://user-images.githubusercontent.com/49669630/107117394-0eb45280-68b5-11eb-8b51-7f0395bfe4d6.png)
+
+5. Click "Apply" and then "OK"
+6. Rerun the script. The script should be successfully compiled and run without this error. This should shorten command line by default for other scripts too.
