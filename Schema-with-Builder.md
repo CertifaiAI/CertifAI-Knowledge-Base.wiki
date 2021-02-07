@@ -9,4 +9,4 @@ Schema sc = new Schema.Builder()
                 .build();
 ``` 
 
-**Note**, there's only semicolon after the line __build()__.
+**Note**: there's only needs a semicolon after the line __build()__.
