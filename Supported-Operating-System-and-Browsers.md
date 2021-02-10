@@ -1,7 +1,8 @@
-* Classifai works on multiple operating systems (Windows, Ubuntu, Centos, Mac). Check out [installation section](https://docs.classifai.ai/product/installation) for supported OS version and installation details.
+* Classifai works on multiple operating systems (Windows, Ubuntu, Centos, Mac).  
+Check out [installation section](https://docs.classifai.ai/product/installation) for supported OS version and installation details.
 
-* Classifai is a web-based application which can opens in either Chrome, Firefox browser or any Chromium-based browser such as Opera and Vivaldi.
-(Note: Internet Explorer & Microsoft Edge is not supported)
+* Classifai is a web-based application which can opens in either **Chrome**, **Firefox** or any Chromium-based browser such as **Opera** and **Vivaldi**.  
+**(Note: Internet Explorer & Microsoft Edge is not supported)**
 
 * Diagram below shows an overview of Classifai environment:
 
