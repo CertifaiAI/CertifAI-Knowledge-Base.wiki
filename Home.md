@@ -35,4 +35,5 @@ Some templates might be of use for support:
 
 **Classifai**
 - [Moved Image Retrieval](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Moved-Image-Retrieval)
+- [Multi Data Types Supported](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Multi-Data-Types-Supported)
 
