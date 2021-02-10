@@ -1,3 +1,21 @@
+There are 2 approaches to clear the browser cache.
+
+### Approach 1
+
+> Note: This approach will clear the cache from all sites. Do proceed with [second approach](#approach-2) if that is not desired.
+
+1. At the top right of your browser, click vertical ellipsis button ![vertical ellipsis icon](https://user-images.githubusercontent.com/76939137/107483194-ad91c500-6bbb-11eb-9aae-edadf15a20bd.png).
+
+2. Click More tools and then choose Clear browsing data.
+
+![clear-browsing-data](https://user-images.githubusercontent.com/76939137/107484570-948a1380-6bbd-11eb-8acc-0a23cb8d0f66.png)
+
+3. At the top, choose a time range. To delete everything, select All time. Next to "Cookies and other site data" and "Cached images and files," check the boxes. Click Clear data and done!
+
+![clear-browsing-data-2](https://user-images.githubusercontent.com/76939137/107484598-9ce24e80-6bbd-11eb-8d41-afdff784fbff.png)
+
+### Approach 2
+
 1. Please check your version of ClassifAI, make sure it's the [latest version](https://docs.classifai.ai/product/release-notes). If not, download it from [here](https://github.com/CertifaiAI/classifai#installation).
 
 ![](https://user-images.githubusercontent.com/76682536/107117351-c006b880-68b4-11eb-9c83-2900ce3c3796.png)
