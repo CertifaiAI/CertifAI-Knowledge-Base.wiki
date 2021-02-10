@@ -34,6 +34,7 @@ Some templates might be of use for support:
 - [Installing Plotly Extension for Jupyter](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Installing-Plotly-Extension-for-Jupyter)
 
 **Classifai**
+- [Supported Operating Systems and Browsers](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Supported-Operating-System-and-Browsers)
 - [Moved Image Retrieval](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Moved-Image-Retrieval)
 - [Multi Data Types Supported](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Multi-Data-Types-Supported)
 - [Clear Browser Cache](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Clear-Browser-Cache)
