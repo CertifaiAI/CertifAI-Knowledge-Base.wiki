@@ -17,6 +17,7 @@ Some templates might be of use for support:
 - [Entry point for Java program](https://github.com/CertifaiAI/certifai-wiki/wiki/Entry-Point-for-Java-Program)
 - [Use Plugin Registry](https://github.com/CertifaiAI/certifai-wiki/wiki/Use-Plugin-Registry)
 - [Start a New Project with DL4J Dependencies](https://github.com/CertifaiAI/certifai-wiki/wiki/New-Project-with-DL4J-Dependencies)
+- [Increase maximum heap space in IntelliJ](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Increase-maximum-heap-space-in-IntelliJ)
 
 **Deeplearning4j**
 - [Schema Builder](https://github.com/CertifaiAI/certifai-wiki/wiki/Schema-with-Builder)
