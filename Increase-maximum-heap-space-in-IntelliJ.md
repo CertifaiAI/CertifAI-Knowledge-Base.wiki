@@ -1,6 +1,6 @@
 Step 1. Open IntelliJ
 
-Step 2. Open *Run / Debug Configuration Dialog* and click *edit Configuration*
+Step 2. Open *Run / Debug Configuration Dialog* and click *Edit Configuration*
 ![image](https://user-images.githubusercontent.com/76682536/108187829-dc72e280-7149-11eb-9c17-89bf6ecd1c41.png)
 
 Step 3. Click the *modify options* and make sure the VM options is checked
