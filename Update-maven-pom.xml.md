@@ -1,6 +1,6 @@
 # Step by Step Solutions
 
-Step 1 : Reimport maven project 
+Step 1 : Reimport maven project (Reload project)
 
 ![](https://github.com/NazurahK0501/image/blob/main/Update%20pom%20file/reimport%20maven.png)
 
