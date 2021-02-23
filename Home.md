@@ -18,6 +18,8 @@ Some templates might be of use for support:
 - [Use Plugin Registry](https://github.com/CertifaiAI/certifai-wiki/wiki/Use-Plugin-Registry)
 - [Start a New Project with DL4J Dependencies](https://github.com/CertifaiAI/certifai-wiki/wiki/New-Project-with-DL4J-Dependencies)
 - [Increase maximum heap space in IntelliJ](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Increase-maximum-heap-space-in-IntelliJ)
+- [Terminate Port 9000](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Terminate-Port-9000)
+- [Update maven pom file](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Update-maven-pom.xml)
 
 **Deeplearning4j**
 - [Schema Builder](https://github.com/CertifaiAI/certifai-wiki/wiki/Schema-with-Builder)
