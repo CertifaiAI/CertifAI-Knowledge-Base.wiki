@@ -23,7 +23,7 @@ Some templates might be of use for support:
 - [Schema Builder](https://github.com/CertifaiAI/certifai-wiki/wiki/Schema-with-Builder)
 
 **Java Programming**
-- TBD
+- [Setting up Properties in config](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Setting-up-properties-in-config)
 
 **Python Programming**
 - TBD
