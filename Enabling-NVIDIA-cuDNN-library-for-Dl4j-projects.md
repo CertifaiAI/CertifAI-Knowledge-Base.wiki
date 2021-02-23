@@ -23,5 +23,6 @@ In short, we will need to install CUDA and cuDNN first in our machine to be able
 If you need further explanation, please find the link for installation guide below:
 1. CUDA installation guide: https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html
 2. cuDNN installation guide: https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html
-Key Takeaway
+
+### Key Takeaway
 If our machine has CUDA-enabled GPUs installed, we can make use of the GPUs to accelerate our application. However, to be able to utilize the GPUs for our project, please make sure that CUDA and cuDNN is installed, and the Java Maven dependencies is add properly.
