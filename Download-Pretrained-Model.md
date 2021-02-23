@@ -14,4 +14,8 @@
 
 ![](https://github.com/muhammad-amirul-96/images/blob/main/okay.png?raw=true)
 
+(Alternative Step 2).
+Directly copy the url of interest in the browser to download the file. The configuration file is in [here](https://github.com/CertifaiAI/TrainingLabs/blob/be3c7b0b462fe528bedef2eb7631dbde3a3b3678/dl4j-cv-labs/src/main/resources/config.properties).  
+Proceed with putting it on the path where the model should be placed.
+
 
