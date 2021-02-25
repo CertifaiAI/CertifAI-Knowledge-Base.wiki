@@ -26,6 +26,8 @@ Click `File > Close Project` and re-import the pom.xml with the project as follo
 
 ![ezgif-2-060140d7deba](https://user-images.githubusercontent.com/77421349/109122963-46ac0880-7784-11eb-84fc-6a375b6f4207.gif)
 
+You can refer to [Intellij Proper Setup for Training Labs to Run](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Intellij-Proper-Setup-for-Training-Labs-to-Run) on how to import the project properly **(step 3 - step 4)**
+
 ### Key Takeaway
 
 When you import a maven project, intellij will create an intellij project (inside the .idea folder and .iml file) that mirrors the content of the pom.xml.  
