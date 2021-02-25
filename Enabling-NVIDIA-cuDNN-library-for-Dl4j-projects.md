@@ -8,16 +8,33 @@ In short, we will need to install CUDA and cuDNN first in our machine to be able
 1. Install CUDA and cuDNN of following version:
    - <a href="https://developer.nvidia.com/cuda-10.1-download-archive-update2">CUDA version v10.1.243</a>
    - `cuDNN v7.6.3 (August 23, 2019), for CUDA 10.1` which can be downloaded <a href="https://developer.nvidia.com/rdp/cudnn-archive">here</a> as follows:
-   <img src="https://github.com/muhammad-amirul-96/images/blob/main/cudnn-ver.png?raw=true" width="800"/>
+
+  <img src="https://user-images.githubusercontent.com/77421349/109098996-46e4dd80-775d-11eb-9e59-e77fa50fd6d6.png" width="800"/>
+
+<br/>
+<br/>
 
 2. Uncomment the lines in the two POM.xml files.
-   - `TrainingLabs>dl4j-cv-labs>pom.xml`
-   <img src="https://github.com/muhammad-amirul-96/images/blob/main/pomm.png?raw=true" width="800"/>
+<ul>
+<li>
+<code>TrainingLabs>dl4j-cv-labs>pom.xml</code>
+<br/>
+<br/>
+<img src="https://user-images.githubusercontent.com/77421349/109098982-42b8c000-775d-11eb-8a3e-ceb103ed2b4f.png" width="800"/>
+</li>
+<br/>
+<li>
+<code>TrainingLabs>dl4j-labs>pom.xml</code>
+<br/>
+<br/>
+<img src="https://user-images.githubusercontent.com/77421349/109098984-43515680-775d-11eb-9512-1021d7024b2f.png" width="800"/>
+<br/>
+</li>
+</ul>
 
-   - `TrainingLabs>dl4j-labs>pom.xml`
-   <img src="https://github.com/muhammad-amirul-96/images/blob/main/pomm2.png?raw=true" width="800"/>
 3. Edit POM.xml file in `TrainingLabs>pom.xml`
-   <img src="https://github.com/muhammad-amirul-96/images/blob/main/pom3.png?raw=true"/>
+
+   <img src="https://user-images.githubusercontent.com/77421349/109098981-42202980-775d-11eb-89e6-30348d1be3d0.png"/>
 4. Reload maven 
 
 If you need further explanation, please find the link for installation guide below:
