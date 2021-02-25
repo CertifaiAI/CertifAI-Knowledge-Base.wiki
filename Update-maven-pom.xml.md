@@ -16,12 +16,15 @@ Then, try **Step 1** again.
 
 If Solution 1 did not resolved the issue, delete the **.idea directory** and the **project's .iml file** as follows:
 1. `TrainingLabs > .idea`<br/>
-![](https://github.com/muhammad-amirul-96/images/blob/main/idea.png?raw=true)
+![](https://user-images.githubusercontent.com/77421349/109098976-40566600-775d-11eb-9a3f-55a17764f05c.png)
 
 2. `TrainingLabs > .iml`<br/>
-![](https://github.com/muhammad-amirul-96/images/blob/main/iml.png?raw=true)
+![](https://user-images.githubusercontent.com/77421349/109098978-40eefc80-775d-11eb-9292-4dabe7568063.png)
 
 Once the file and the directory are deleted, re-import the project into intellij.
+Click `File > Close Project` and re-import the pom.xml with the project as follows:
+
+![ezgif-2-060140d7deba](https://user-images.githubusercontent.com/77421349/109122963-46ac0880-7784-11eb-84fc-6a375b6f4207.gif)
 
 ### Key Takeaway
 
