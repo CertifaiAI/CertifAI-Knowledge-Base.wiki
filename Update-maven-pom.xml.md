@@ -27,6 +27,7 @@ Once the file and the directory are deleted, re-import the project into intellij
 
 When you import a maven project, intellij will create an intellij project (inside the .idea folder and .iml file) that mirrors the content of the pom.xml.  
 If you change the pom.xml, you'll need to reload the intellij project.  **(Solution 1 - Step 1)**.   
-However occasionally the changes were not reflected in the .idea folder and .iml file, leading to our suggestion for **Solution 2**.   
+However occasionally the changes were not reflected in the .idea folder and .iml file,  
+leading to our suggestion for **Solution 2**.   
 
 
