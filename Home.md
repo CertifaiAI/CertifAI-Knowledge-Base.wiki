@@ -26,6 +26,7 @@ Some templates might be of use for support:
 - [Schema Builder](https://github.com/CertifaiAI/certifai-wiki/wiki/Schema-with-Builder)
 - [Enabling NVDIA cuDNN library for Dl4j projects](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Enabling-NVIDIA-cuDNN-library-for-Dl4j-projects)
 - [Download Pretrained Model](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Download-Pretrained-Model)
+- [Replace InMemoryStatsStorage() into FileStatsStorage() for UIServer dl4j](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Replace-InMemoryStatsStorage()-into-FileStatsStorage()-for-UIServer-dl4j)
 
 **Java Programming**
 - [Setting up Properties in config](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Setting-up-properties-in-config)
