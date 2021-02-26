@@ -22,5 +22,8 @@
 
 ![image](https://user-images.githubusercontent.com/49669630/107117394-0eb45280-68b5-11eb-8b51-7f0395bfe4d6.png)
 
+3.1 If your interface is this, click the Modify options and select Shorten command line 
+![image (2)](https://user-images.githubusercontent.com/59526258/109256357-d3140500-7830-11eb-9a30-9b01c59dff85.png)
+
 5. Click "Apply" and then "OK"
 6. Rerun the script. The script should be successfully compiled and run without this error. This should shorten command line by default for other scripts too.
