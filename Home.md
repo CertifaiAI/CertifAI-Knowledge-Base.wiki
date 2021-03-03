@@ -21,6 +21,7 @@ Some templates might be of use for support:
 - [Terminate Port 9000](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Terminate-Port-9000)
 - [Update maven pom file](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Update-maven-pom.xml)
 - [Deleting .m2 Folder](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Deleting-.m2-Folder)
+- [Links to Manually Download Pretrained Model](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Links-to-Manually-Download-Pretrained-Model)
 
 **Deeplearning4j**
 - [Schema Builder](https://github.com/CertifaiAI/certifai-wiki/wiki/Schema-with-Builder)
