@@ -1,6 +1,6 @@
 ### Step-by-step Solutions:
 
-In this section, we will learn how to create a new Maven project from scratch. So, get your Intellij ready, and we will start right away!
+In this section, we will learn how to create a new Maven project from scratch. So, get your Intellij ready, and we will start it right away!
 
 Things covered in this section:
 - <a href="#mp">Creating a new Maven project</a>
@@ -57,7 +57,8 @@ In order to edit the POM.xml smoothly, first, we need to know what are the depen
 
    ![import library](https://user-images.githubusercontent.com/77421349/109785915-96d51000-7c47-11eb-9052-ee7a60c6aa16.gif)
 
-Key Takeaway:
+### Key Takeaway
+
 With Maven, we can manage our project efficiently. We can add some other dependencies and we can change the version of the dependencies. Make sure the dependencies are compatible with each other.
 
 
