@@ -1,4 +1,4 @@
-## When will this solution may be helpful?:
+## When will this solution may be helpful?
 
 SSLException Error happens when there is a lost of connection between server and client. There is no way to resume a download in Intellij. Rerunning the whole file is still an option as a second attempt to try downloading the model again, but a much safer way would be to direct download the pretrained model using a browser.
 
