@@ -2,12 +2,8 @@
 
 In this section, we will learn on how to work with `ArrayList`. But, before we jump into `ArrayList`, let us understand what is an `array`.
 
-<br/>
-
 ### What is an array?
 An array is a container object that holds a collection of data of the same type. The **size of an array cannot be changed** once we created it. 
-
-<br/>
 
 ### Create Arrays in Java
 Let say we want to create an array of strings. First, we have to declare an array by defining the variable type which is `String` with square bracket, `String[]`.
@@ -18,8 +14,6 @@ String[] fruits = {"Orange", "Apple", "Banana"};
 ```
 Now, we have an array named `fruits` that can hold `String` values and the values are `Orange`, `Apple` and `Banana` which are listed inside the curly braces.
 
-<br/>
-
 ### Size of an array
 The size of the array is `3` since the array holds three values. We can simply know the size of the array by counting the elements of the array. However, if the size of the array happens to be very big, we can run the following code:
 ```
@@ -29,8 +23,6 @@ System.out.println(fruits.length);
 // output:
 3
 ```
-
-<br/>
 
 ### Accessing the elements of the array
 Now we know that our array has `3` elements, we can access to each element. To access the elements, we first need to know about the `index`.
@@ -78,14 +70,11 @@ Kiwi
 
 Now we have understand the basic of array, we can dive into `ArrayList`.
 
-<br/>
-
 -----------------------------
 
 ### What is ArrayList
-`ArrayList` is an array but unlike `array` that we discussed previously, the size of an `ArrayList` can be changed, which mean, **we can add and remove elements** from `ArrayList`.
-
-<br/>
+`ArrayList` is an array but unlike `array` that we discussed previously, the size of an `ArrayList` can be changed,  
+which mean, **we can add and remove elements** from `ArrayList` adaptively.
 
 ### Create ArrayList in Java
 Let say we want to create an `ArrayList` object named `fruits` that stores strings, the syntax is as follows:
@@ -108,8 +97,6 @@ System.out.println(fruits)
 [Orange, Apple, Banana]
 ```
 
-<br/>
-
 ### Usage of ArrayList in Deeplearning4j project
 We use ArrayList when dealing with `LocalTransformExecutor`. We can look an example in `WomenChessPlayer` which located as follows:
 ```
@@ -117,7 +104,9 @@ TrainingLabs > dl4j-labs > src > main > java > ai.certifai > solution > datavec 
 ```
 ![rr](https://user-images.githubusercontent.com/77421349/110442443-d000fa80-80f5-11eb-96ff-5e09ca350c5b.png)
 
-In `WomenChessPlayer`, we created an ArrayList named `originalData` that holds an ArrayList of Writable objects. The reason we want `originalData` to hold the ArrayList of Writable object is because we want to add `recordReader.next()` which returns an ArrayList of Writable objects into `originalData`.
+In `WomenChessPlayer`, we created an ArrayList named `originalData` that holds an ArrayList of Writable objects.  
+
+The reason we want `originalData` to hold the ArrayList of Writable object is because we want to add `recordReader.next()` which returns an ArrayList of Writable objects into `originalData`.
 
 Failed to add the records from `recordReader` into `originalData` will result in error since we declared the ArrayList which is `originalData` but has not been initialized.
 
