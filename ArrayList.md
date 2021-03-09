@@ -55,10 +55,10 @@ Orange
 Apple
 Banana
 ```
-Note that we can only access element with index number within the range of `0` to `n-1`, where `n` is the **size of the array**. For this case, we can use any integer from `0` to `2` for the index number. Let say we still want to try to access the element at index `3` from the `fruits` array, we will encounter `ArrayIndexOutOfBoundsException` since there is no element at index `3` as image below: 
+Note that we can only access element with index number within the range of `0` to `n-1`, where `n` is the **size of the array**. For this case, we can use any integer from `0` to `2` for the index number. Let say we try to access the element at index `3` from the `fruits` array, exception will be generated, since there is no element at index `3` as image below: 
 
 
-![image](https://user-images.githubusercontent.com/77421349/110428893-08e4a380-80e5-11eb-99b3-ec59c0f369f5.png)
+![image](https://user-images.githubusercontent.com/77421349/110453842-93d39700-8101-11eb-8d5c-fe1cf1877ccb.png)
 
 `ArrayIndexOutOfBoundsException`:
 
