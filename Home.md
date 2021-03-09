@@ -31,7 +31,7 @@ Some templates might be of use for support:
 
 
 **Java Programming**
-- [ArrayList](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Walkthrough-of-ArrayList)
+- [Walkthrough of ArrayList](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Walkthrough-of-ArrayList)
 - [Setting up Properties in config](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Setting-up-properties-in-config)
 - [Creating a new Maven Project and editing pom.xml](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Creating-a-new-Maven-Project-and-editing-pom.xml)
 
