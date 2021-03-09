@@ -4,7 +4,7 @@ In this section, we will learn how to create a new Maven project from scratch. S
 
 Things covered in this section:
 - <a href="#mp">Creating a new Maven project</a>
-- <a href="#pom">Editing the POM.xml file</a>
+- <a href="#pom">Editing the pom.xml file</a>
    - <a href="#cies">Adding `<dependecies>` tag</a>
    - <a href="#cy">Adding `<dependecy>` tag</a>
    - <a href="#artifact">Adding the artifact ID, group ID and the version of the dependency</a>
@@ -16,14 +16,14 @@ Things covered in this section:
 
    ![maven](https://user-images.githubusercontent.com/77421349/109761905-3afc8e00-7c2b-11eb-905b-2965bfdb4545.gif)
 
-   Intellij will start a new project with POM.xml file being already open which looks something like this:
+   Intellij will start a new project with pom.xml file being already open which looks something like this:
 
    ![image](https://user-images.githubusercontent.com/77421349/109768414-d2fe7580-7c33-11eb-95f8-34cd1c4c9425.png)
 
-<h3 id="pom">Editting the POM.xml</h3>
+<h3 id="pom">Editting the pom.xml</h3>
 
-In order to edit the POM.xml smoothly, first, we need to know what are the dependencies that we will be using for our project. Let say we are doing a simple Deeplearning4j project, we will need to add `deeplearning4j-core` and `nd4j-native-platform` to the POM.xml file. Follow the steps below to add the two dependencies into the project:
-1. <h4 id="cies">Add <code>&lt;dependencies&gt;</code> and <code>&lt;dependencies&gt;</code> tag in the POM.xml file.</h4>
+In order to edit the pom.xml smoothly, first, we need to know what are the dependencies that we will be using for our project. Let say we are doing a simple Deeplearning4j project, we will need to add `deeplearning4j-core` and `nd4j-native-platform` to the pom.xml file. Follow the steps below to add the two dependencies into the project:
+1. <h4 id="cies">Add <code>&lt;dependencies&gt;</code> and <code>&lt;dependencies&gt;</code> tag in the pom.xml file.</h4>
 
    Luckily, using Intellij makes thing easier! We just need to write the first few letters (including `<`) then Intellij will give suggestion and we just need to press `enter` as follows:
 
@@ -53,7 +53,7 @@ In order to edit the POM.xml smoothly, first, we need to know what are the depen
 
    Wait for Intellij to resolve the dependencies. Note that the process may take some times, since the dependencies are being downloaded from the Maven repository.
 
-5. **Once all the dependencies are resolved, we can import the library that we want from the dependencies that we added in the POM.xml file**
+5. **Once all the dependencies are resolved, we can import the library that we want from the dependencies that we added in the pom.xml file**
 
    ![import library](https://user-images.githubusercontent.com/77421349/109785915-96d51000-7c47-11eb-9052-ee7a60c6aa16.gif)
 
