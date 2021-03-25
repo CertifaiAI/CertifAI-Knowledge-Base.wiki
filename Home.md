@@ -36,14 +36,14 @@ Some templates might be of use for support:
 - [Creating a new Maven Project and editing pom.xml](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Creating-a-new-Maven-Project-and-editing-pom.xml)
 
 **Python Programming**
-- TBD
+- [Installing Plotly Extension for Jupyter](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Installing-Plotly-Extension-for-Jupyter)
+- [Change Kernel for Jupyter Notebook](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Change-Kernel-for-Jupyter-Notebook)
 
 **Computer Vision**
 - TBD
 
 **Time Series**
-- [Installing Plotly Extension for Jupyter](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Installing-Plotly-Extension-for-Jupyter)
-- [Change Kernel for Jupyter Notebook](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Change-Kernel-for-Jupyter-Notebook)
+- TBD
 
 **Classifai**
 - [Supported Operating Systems and Browsers](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Supported-Operating-System-and-Browsers)
