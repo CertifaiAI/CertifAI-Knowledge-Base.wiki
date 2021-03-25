@@ -33,3 +33,6 @@ You can double whether the right kernel is selected by using the following code.
 <br>
 <br>
 ![image](https://user-images.githubusercontent.com/49669630/112432124-67638000-8d7b-11eb-86a0-baf7b8ea5b07.png)
+
+**Reference**
+https://ipython.readthedocs.io/en/stable/install/kernel_install.html
