@@ -40,7 +40,7 @@ Some templates might be of use for support:
 - [Change Kernel for Jupyter Notebook](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Change-Kernel-for-Jupyter-Notebook)
 
 **Computer Vision**
-- TBD
+- [YOLO V2 predicting one class](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/YOLO-V2-predicting-one-class)
 
 **Time Series**
 - TBD
