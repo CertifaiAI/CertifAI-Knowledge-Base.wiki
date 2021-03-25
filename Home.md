@@ -43,6 +43,7 @@ Some templates might be of use for support:
 
 **Time Series**
 - [Installing Plotly Extension for Jupyter](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Installing-Plotly-Extension-for-Jupyter)
+- [Change Kernel for Jupyter Notebook](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Changing-Kernel-for-Jupyter-Notebook)
 
 **Classifai**
 - [Supported Operating Systems and Browsers](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Supported-Operating-System-and-Browsers)
