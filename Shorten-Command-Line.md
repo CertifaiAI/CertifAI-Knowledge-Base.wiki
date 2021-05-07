@@ -1,3 +1,7 @@
+## Why Does This Happen?
+This issue happens due to the Windows terminal limit for the amount of words per row, it only occurs in Windows (since Linux or Mac has almost no limit to the length of the command line) 
+- In java you include jar libraries by specifying them on the command line ```java -jar a.jar;b.jar;c.jar your.main.Class``` which leads to really long java commands in things as complex as DL4J. 
+
 ## Step-by-step Solutions to Shorten Command Line for a Particular File
 1. Go to task bar and hover over "Run".
 2. Click "Edit Configurations"
