@@ -28,6 +28,7 @@ Some templates might be of use for support:
 - [Enabling NVDIA cuDNN library for Dl4j projects](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Enabling-NVIDIA-cuDNN-library-for-Dl4j-projects)
 - [Manually Download Pretrained Model](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Manually-Download-Pretrained-Model)
 - [Replace InMemoryStatsStorage() into FileStatsStorage() for UIServer dl4j](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Replace-InMemoryStatsStorage()-into-FileStatsStorage()-for-UIServer-dl4j)
+- [Deeplearning4j with Apple M1 Chip](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Deeplearning4j-with-Apple-M1-Chip)
 
 
 **Java Programming**
