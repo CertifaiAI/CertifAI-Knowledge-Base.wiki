@@ -15,7 +15,7 @@
 ![](https://user-images.githubusercontent.com/81958029/122195039-91cf6000-cec8-11eb-8174-59c721ff485c.png)
 &nbsp;
 
-5. Open Rosetta Terminal and install Homebrew using command `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`. Ignore the `(base)` in Rosetta Terminal.
+5. Open Rosetta Terminal and install Homebrew using command `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`. Ignore the `(base)` in the screenshot.
 ![](https://user-images.githubusercontent.com/81958029/122196425-d1e31280-cec9-11eb-9ae1-71aff22ebd08.png)
 &nbsp;
 
@@ -23,7 +23,7 @@
 ![](https://user-images.githubusercontent.com/81958029/122196902-3dc57b00-ceca-11eb-8153-e7e2dc1b9485.png)
 &nbsp;
 
-7. Type `brew tap bell-sw/liberica` in Rosetta Terminal, and you will see the output as below. Ignore the `(dl4j-arm)` in Rosetta Terminal
+7. Type `brew tap bell-sw/liberica` in Rosetta Terminal, and you will see the output as below. Ignore the `(dl4j-arm)` in the screenshot.
 ![](https://user-images.githubusercontent.com/81958029/122198209-892c5900-cecb-11eb-9ceb-c469e63f2086.png)
 &nbsp;
 
