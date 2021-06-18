@@ -51,3 +51,4 @@ Some templates might be of use for support:
 - [Moved Image Retrieval](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Moved-Image-Retrieval)
 - [Multi Data Types Supported](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Multi-Data-Types-Supported)
 - [Clear Browser Cache](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Clear-Browser-Cache)
+- [Walkaround for Unsupported Image Type](https://github.com/CertifaiAI/CertifAI-Knowledge-Base/wiki/Image-Type-Unsupported-Walkaround)
