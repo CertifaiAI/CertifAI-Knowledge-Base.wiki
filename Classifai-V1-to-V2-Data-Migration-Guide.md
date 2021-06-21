@@ -13,7 +13,7 @@ There are 2 scenario users might face:
 2. Project that consists of images from multiple folders.
 
 ## Project with Images from Single Folder
-The data migration will be automatically done for you automatically.
+The data migration will be done for you automatically.
 
 ## Project with Images from Multiple Folders
 **1. Projects those are detected with multiple folders import will be prompted in a window named `Project Path Reconfiguring`.**
