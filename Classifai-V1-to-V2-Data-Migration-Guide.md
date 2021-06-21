@@ -2,7 +2,7 @@
 [ClassifAI v2.0.0 alpha1](https://github.com/CertifaiAI/classifai/releases/tag/v2.0.0-alpha1) is released with many new features enabled!
 
 # Migrating V1 Data to V2
-Now, each project in v2.0.0 alpha1 only contains images in a single folder. This will cause the existing projects with multiple folders import invalid in v2.
+Now, each project in v2.0.0 alpha1 only contains images in a single folder. This will cause the existing projects with multiple folders imported invalid in v2.
 
 Therefore, we have built a data migration script that will assist you when you are converting your v1 ClassifAI data to v2.
 
@@ -20,12 +20,12 @@ The data migration will be done for you automatically.
 ![image](https://user-images.githubusercontent.com/76682536/122700601-2f86ae80-d27e-11eb-911a-ea7d16e3f6e2.png)
 
 Component details:
-1. Project Type : Project is BOUNDINGBOX / SEGMENTATION.
-2. Project Name : The name of project.
-3. Migrate Button : Migrate Button, click to select new project path.
-4. Migration Status : Status shows project migration status.
+1. Project Type: Project is BOUNDINGBOX / SEGMENTATION.
+2. Project Name: The name of the project.
+3. Migrate Button: Migrate Button, click to select new project path.
+4. Migration Status: Status shows project migration status.
 
-**2. Initially the project status will be not migrated.**
+**2. Initially, the project status will be not migrated.**
 
 ![image](https://user-images.githubusercontent.com/76682536/122701338-98baf180-d27f-11eb-8614-0987c7638a4c.png)
 
@@ -51,10 +51,10 @@ Component details:
 ![image](https://user-images.githubusercontent.com/76682536/122706093-b8efae00-d289-11eb-9364-9149c539dfde.png)
 
 
-### To skip certain project for migration, leave the path empty and the project will be skipped.
+### To skip a certain project for migration, leave the path empty and the project will be skipped.
 
 ### Revert back to V1
-1. If you decided to hold back from migrating to v2, click `cancel` button to stop the process.
+1. If you decided to hold back from migrating to v2, click the `cancel` button to stop the process.
 
 ![image](https://user-images.githubusercontent.com/76682536/122706431-82fef980-d28a-11eb-8f2b-586cae69be1f.png)
 
