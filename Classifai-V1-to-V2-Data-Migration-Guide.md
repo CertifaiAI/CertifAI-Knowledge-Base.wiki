@@ -59,6 +59,7 @@ Component details:
 ![image](https://user-images.githubusercontent.com/76682536/122706431-82fef980-d28a-11eb-8f2b-586cae69be1f.png)
 
 2. You will see a message prompted as below.
+
 ![image](https://user-images.githubusercontent.com/76682536/122706660-fdc81480-d28a-11eb-8c5f-26eae0377e42.png)
 
 3. Uninstall ClassifAI v2 and reinstall back ClassifAI v1. 
