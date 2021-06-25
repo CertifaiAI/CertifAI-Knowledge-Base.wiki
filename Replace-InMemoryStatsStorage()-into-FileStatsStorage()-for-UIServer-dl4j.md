@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/76682536/109267177-1af05780-7844-11eb-8272-c289675db7c4.png)
 
 4. Create a class that read in the files. The main functions may look like this
-
+```
       public static void main(String[] args) throws Exception
       {
           StatsStorage statsStorage = new FileStatsStorage(new File("myNetworkTrainingStats.dl4j"));    
@@ -20,6 +20,7 @@
           uiServer.attach(statsStorage);
           System.in.read();
       }
+```
 
 5. Run the code just created above and you may see the url in the run column.
 
